@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fafafa;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#fff;
+    border-bottom:1px solid #dbdbdb;
+    display:flex;
+    justify-content:center;
+    padding:15px;
+}
+
+.nav-logo img{
+    width:45px;
+}
+
+/* Main Container */
+
+.container{
+    max-width:900px;
+    margin:50px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:70px;
+    padding:20px;
+}
+
+/* Phone */
+
+.phone-section{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.phone{
+    width:280px;
+    border-radius:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.screen{
+    display:none;
+}
+
+/* Login Section */
+
+.login-section{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Login Box */
+
+.login-box{
+
+    width:350px;
+
+    background:white;
+
+    border:1px solid #dbdbdb;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.logo{
+
+    width:80px;
+
+    margin-bottom:25px;
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    border:1px solid #dbdbdb;
+
+    border-radius:5px;
+
+    background:#fafafa;
+
+    font-size:14px;
+}
+
+input:focus{
+
+    outline:none;
+
+    border-color:#0095f6;
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#0095f6;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background:#1877f2;
+}
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:25px 0;
+}
+
+.divider span{
+
+    flex:1;
+
+    height:1px;
+
+    background:#dbdbdb;
+}
+
+.divider p{
+
+    margin:0 15px;
+
+    color:gray;
+
+    font-weight:600;
+}
+
+.facebook-login{
+
+    text-decoration:none;
+
+    color:#385185;
+
+    font-weight:600;
+
+    display:block;
+
+    margin-bottom:15px;
+}
+
+.facebook-login:hover{
+
+    color:#1877f2;
+}
+
+.forgot{
+
+    text-decoration:none;
+
+    color:#00376b;
+
+    font-size:13px;
+}
+
+/* Signup */
+
+.signup-box{
+
+    width:350px;
+
+    background:white;
+
+    border:1px solid #dbdbdb;
+
+    margin-top:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-radius:10px;
+}
+
+.signup-box a{
+
+    text-decoration:none;
+
+    color:#0095f6;
+
+    font-weight:600;
+}
+
+/* Download */
+
+.download{
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+.download p{
+
+    margin-bottom:15px;
+}
+
+.stores{
+
+    display:flex;
+
+    gap:10px;
+
+    justify-content:center;
+}
+
+.stores img{
+
+    width:140px;
+
+    transition:.3s;
+}
+
+.stores img:hover{
+
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+
+    margin-top:60px;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:gray;
+
+    font-size:13px;
+}
+
+.footer-links{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-bottom:15px;
+}
+
+.footer-links a{
+
+    color:gray;
+
+    text-decoration:none;
+}
+
+.footer-links a:hover{
+
+    color:black;
+}
+
+.copyright{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .container{
+
+        flex-direction:column;
+
+        gap:20px;
+    }
+
+    .phone-section{
+
+        display:none;
+    }
+
+    .login-box,
+    .signup-box{
+
+        width:100%;
+    }
+
+    .stores{
+
+        flex-direction:column;
+
+        align-items:center;
+    }
+
+    .copyright{
+
+        flex-direction:column;
+
+        gap:5px;
+    }
+}
